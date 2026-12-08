@@ -1,9 +1,9 @@
 # EGO1 24 小時制數位時鐘（純 XUP_LIB Block Design）使用與驗收說明
 
-## 檔案清單（`D:\我的下載\ego1_clock\`）
+## 檔案清單
 
 - `build_ego1_clock.tcl`：Vivado 2019.1 一鍵建置 Tcl 腳本（建立專案、匯入 `XUP_LIB`、自動搭建純邏輯閘 Block Design、匯入未修改之 `lab0.xdc` 並產出 `.bit` 燒錄檔）。
-- `lab0.xdc`：老師提供之 EGO1 原版腳位約束檔（完全未修改）。
+- `lab0.xdc`：老師提供之 EGO1 原版腳位約束檔。
 
 ---
 
